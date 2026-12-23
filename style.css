@@ -1,0 +1,470 @@
+* {
+ border: 0px;
+ margin: 0 auto;
+ outline: 0px;
+ padding: 0px;
+}
+
+body {
+ width: 100%;
+}
+
+#container {
+ width: 100%;
+ background-color: white;
+ display: flex;
+}
+
+@font-face{
+font-family: 'Montserrat-Regular';
+src: url('fonts/Montserrat-Regular.ttf') format('truetype');
+font-weight: 400; /* regular weight */
+font-style: normal;
+}
+
+@font-face{
+font-family: 'Montserrat-Bold';
+src: url('fonts/Montserrat-Bold.ttf') format('truetype');
+font-weight: 400; /* regular weight */
+font-style: normal;
+}
+
+@font-face{
+font-family: 'Montserrat-Black';
+src: url('fonts/Montserrat-Black.ttf') format('truetype');
+font-weight: 400; /* regular weight */
+font-style: normal;
+}
+
+@font-face{
+font-family: 'Aileron-Bold';
+src: url('fonts/Aileron-Bold.otf') format('truetype');
+font-weight: 400; /* regular weight */
+font-style: normal;
+}
+
+@font-face{
+font-family: 'Lexend[wght]';
+src: url('fonts/Lexend[wght].ttf') format('truetype');
+font-weight: 400; /* regular weight */
+font-style: normal;
+}
+
+@font-face{
+font-family: 'Mona-Sans-Bold';
+src: url('fonts/Mona-Sans-Bold.ttf') format('truetype');
+font-weight: 400; /* regular weight */
+font-style: normal;
+}
+
+@font-face{
+font-family: 'NeueHaasDisplayBold';
+src: url('fonts/NeueHaasDisplayBold.ttf') format('truetype');
+font-weight: 400; /* regular weight */
+font-style: normal;
+}
+
+@font-face{
+font-family: 'Poppins-Bold';
+src: url('fonts/Poppins-Bold.ttf') format('truetype');
+font-weight: 400; /* regular weight */
+font-style: normal;
+}
+
+@font-face{
+font-family: 'PublicSans-Bold';
+src: url('fonts/PublicSans-Bold.otf') format('truetype');
+font-weight: 400; /* regular weight */
+font-style: normal;
+}
+
+header{
+ position: fixed;
+ width: 100%;
+ height: 120px;
+ display: flex;
+ font-family: 'Montserrat-Bold';
+ background-color: white;
+ font-size: 13px;
+ -webkit-backdrop-filter: blur(5px);
+ z-index: 100;
+box-shadow: 0 0 50px rgba(0, 0, 0, 0.1);
+}
+
+#learnix_logo{
+ width: 130%;
+ border-radius: 100%;
+}
+
+header a{
+display: flex;
+width: 10%;
+align-items: center;
+justify-content: center;
+gap: 20px;
+text-decoration: none;
+margin-left: 120px;
+}
+
+header a p{
+ font-size: 40px;
+ color: #202446;
+}
+
+#section-one{
+ margin-top: 40px;
+ background-color: #0015FF0A;
+
+}
+
+#two-texts{
+ margin-bottom: 40px;
+ width: 100%;
+}
+
+#two-texts h1{
+ font-family: 'Montserrat-Bold';
+ color: #202446;
+ margin-left: 20px;
+ width: 90%;
+ font-size: 30px;
+ margin-top: 150px;
+ margin-bottom: 20px;
+}
+
+#two-texts h1 span{
+ color: #4BBF23;
+}
+
+#two-texts p{
+ font-family: 'Montserrat-Regular';
+ color: #000000A6;
+ margin-left: 20px;
+ width: 80%;
+ font-size: px;
+}
+
+#image-ticks{
+ display: flex;
+ flex-direction: column-reverse;
+ align-items: center;
+ width: 100%;
+
+}
+
+#tick{
+ display: flex;
+ flex-direction: row;
+ width: 90%;
+ margin-top: 30px;
+ font-family: 'Montserrat-Regular';
+ color: black;
+ font-size: 14px;
+ margin-bottom: 30px;
+color: #4BBF23;
+}
+
+#tick img{
+ width: 30%;
+}
+
+#flexible{
+ display: flex;
+ flex-direction: row;
+align-items: center;
+ width: 20%;
+gap: 5px;
+}
+
+#learning-path{
+ display: flex;
+ flex-direction: row;
+ align-items: center;
+ width: 20%;
+ gap: 10px;
+}
+
+
+#Community{
+ display: flex;
+ flex-direction: row;
+ width: 20%;
+ align-items: center;
+ gap: 10px;
+}
+
+#image-description {
+ width: 90%;
+ border-radius: 5%;
+ margin-bottom: 70px;
+}
+
+#section-two{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ flex-direction: column;
+ width: 100%;
+ background-color: white;
+}
+
+
+#section-two #companies{
+font-family: 'Montserrat-Bold';
+font-size: 20px;
+width: 90%;
+text-align: center;
+color: #202446;
+margin-top: 70px;
+margin-bottom: 30px;
+}
+
+#microsoft{
+ font-family: 'NeueHaasDisplayBold';
+ margin-right: 15px;
+}
+
+#walmart{
+ font-family: 'Aileron-Bold';
+margin-right: 15px;
+}
+
+#airbnb{
+ font-family: 'Lexend[wght]';
+ margin-right: 15px;
+}
+
+#fedex{
+ font-family: 'Poppins-Bold';
+margin-right: 15px;
+}
+
+#section-two marquee{
+ width: 70%;
+ color: #8F92ACDB;
+ font-size: 12px;
+ margin-bottom: 30px;
+}
+
+#section-two #line{
+ background-color: #8F92ACDB;
+ height: 1px;
+ width: 90%;
+margin-bottom: 100px;
+}
+
+#popular-explore{
+ width: 80%;
+ font-family: 'montserrat-Bold';
+ margin-left: 30px;
+color: #202446;
+margin-bottom: 80px;
+}
+
+#popular-explore a{
+ font-family: 'montserrat-Regular';
+ margin-top: 5px;
+ color: #4BBF23;
+}
+
+.course{
+ background-color: white;
+ width: 80%;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ border-radius: 20px;
+ margin-bottom: 40px;
+box-shadow: 0 0 50px rgba(0, 0, 0, 0.1)
+;
+}
+
+.course img{
+ width: 80%;
+border-radius: 20px;
+margin-top: 35px;
+margin-bottom: 30px;
+}
+
+.course h1{
+ font-family: 'montserrat-Bold';
+ font-size: 20px;
+margin-bottom: 10px;
+width: 100%;
+}
+
+.course p{
+ font-family: 'montserrat-Regular';
+ font-size: 15px;
+ width: 100%;
+}
+
+.course .name-description{
+ margin-left: 35px;
+ margin-bottom: 35px;
+}
+
+.course button{
+ background-color: #4BBF23;
+ color: white;
+ border-radius: 30px;
+ width: 80%;
+ height: 40px;
+font-family: 'montserrat-Regular';
+}
+
+.class-student{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 30px;
+ margin-bottom: 30px;
+}
+
+.class-student p{
+ font-size: 12px;
+}
+
+.class-student img{
+ width: 15px;
+}
+
+.class{
+ display: flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+}
+
+.student{
+ display: flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+}
+
+#section-three{
+background-color: #38CE211C;
+display: flex;
+flex-direction: column;
+margin-bottom: 50px;
+}
+
+#section-three img{
+ width: 30%;
+ border-radius: 100px;
+ margin-bottom: 15px;
+ border: 4px solid white;
+box-shadow: 0 0 10px black;
+}
+
+#section-three .mentor{
+ display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+width: 100%;
+margin-bottom: 40px;
+font-family: 'montserrat-Regular';
+}
+
+#section-three h1{
+ font-family: 'montserrat-Bold';
+ margin-bottom: 60px;
+ margin-top: 40px;
+ margin-left: 20px;
+}
+
+#news-letter{
+ display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+width: 80%;
+text-align: center;
+background-color: white;
+border-radius: 30px;
+margin-bottom: 40px;
+}
+
+#news-letter h1{
+ font-family: 'montserrat-Bold';
+ margin-top: 60px;
+ margin-bottom: 20px;
+ color: white;
+}
+
+
+#news-letter p{
+font-family: 'montserrat-Regular';
+margin-bottom: 30px;
+color: white;
+}
+
+#news-letter input{
+ border: 1px solid #0000003B;
+ border-radius: 30px;
+ height: 40px;
+ width: 80%;
+margin-bottom: 20px;
+padding-left: 30px;
+}
+
+#news-letter ::placeholder{
+ font-family: 'montserrat-Regular';
+}
+
+#news-letter button{
+ height: 40px;
+width: 50%;
+border-radius: 30px;
+font-family: 'montserrat-Regular';
+background-color: #4BBF23;
+margin-bottom: 50px;
+color: white;
+}
+
+#texts-bg{
+ background-color: #4BBF23;
+box-shadow: 0 0 10px #00000038;
+border-radius: 30px;
+margin-bottom: 40px;
+}
+
+footer{
+display: flex;
+flex-direction: column;
+width: 100%;
+font-family: 'montserrat-Regular';
+background-color: #38CE211C;
+}
+
+
+footer ul{
+ margin-left: 30px;
+ margin-bottom: 30px;
+}
+
+footer li{
+ list-style-type: none;
+}
+
+footer a{
+ text-decoration: none;
+ color: black;
+font-size: 12px;
+}
+
+footer h1{
+ margin-left: 30px;
+ margin-bottom: 20px;
+font-size: 20px;
+margin-top: 30px;
+}
+
+footer p{
+ text-align: center;
+ font-size: 10px;
+ margin-bottom: 20px;
+}
